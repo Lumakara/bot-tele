@@ -1,0 +1,19 @@
+# deps
+node_modules/
+
+# secrets
+.env
+.ssh/
+
+# runtime data (berisi saldo/order user)
+database/*.json
+database/*.db
+media/bukti/*
+media/*.jpg
+media/*.bin
+media/qris.jpg
+
+# logs & misc
+*.log
+.DS_Store
+Thumbs.db
