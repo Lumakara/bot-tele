@@ -17,3 +17,4 @@ media/qris.jpg
 *.log
 .DS_Store
 Thumbs.db
+database/*.bak

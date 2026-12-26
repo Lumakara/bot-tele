@@ -1,0 +1,7 @@
+Hak Cipta © 2026 Nihilux Shop. Seluruh hak dilindungi.
+
+Dilarang menyalin, mengubah, menjual ulang, atau menyebarkan kode, desain,
+dan gambar bot ini tanpa izin tertulis dari pemilik hak cipta.
+Pembeli hanya boleh mengubah config/config.js.
+
+Pustaka pihak ketiga di src/vendor/qr tetap milik pembuatnya (lisensi MIT).
